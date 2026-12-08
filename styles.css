@@ -499,6 +499,19 @@ details p {
     display: flex;
   }
 
+  .navbar #flags {
+    display: none;
+    width: 100%;
+    justify-content: flex-start;
+    padding: 12px 5px;
+    gap: 15px;
+    order: 1;
+  }
+
+  #nav-toggle:checked ~ #flags {
+    display: flex;
+  }
+
   .nav-item {
     width: 100%;
   }
