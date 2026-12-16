@@ -34,6 +34,8 @@ main {
   --clr-darkslategray: #2f4f4f;
   --clr-silver: #c0c0c0;
   --clr-indigo: #4b0082;
+  --clr-metalblue: #236484;
+  --clr-darkslateblue: #483D8B;
 }
 
 ul {
@@ -61,7 +63,7 @@ li {
 }
 
 header {
-  background: var(--clr-cadetblue);
+  background: var(--clr-metalblue);
   border-bottom: 1px solid var(--clr-black);
   position: sticky;
   top: 0;
@@ -143,6 +145,14 @@ header .navbar {
   background: var(--clr-snow);
 }
 
+.hero-image {
+  width: auto;
+  max-width: 100%;
+  max-height: calc(100vh - 180px);
+  object-fit: contain;
+}
+
+
 .role {
   margin-bottom: 10px;
 }
@@ -153,7 +163,7 @@ header .navbar {
 }
 
 footer {
-  background: var(--clr-cadetblue);
+  background: var(--clr-metalblue);
   text-align: center;
   padding: 20px;
   border-top: 1px solid var(--clr-black);
@@ -169,7 +179,7 @@ footer {
 .bio {
   margin-bottom: 20px;
   margin-top: 10px;
-  text-align: justify;
+  font-size: 1.5em;
 }
 
 .bio a {
@@ -179,6 +189,7 @@ footer {
 .about-me-title {
   margin-bottom: 5px;
   margin-top: 5px;
+  font-size: 1.7em;
 }
 
 .publications-title {
@@ -388,6 +399,7 @@ p.teaching-paragraph {
 
 .research-paragraph {
   margin: 10px;
+  line-height: 1.5;
 }
 
 .acordeon-container {
@@ -437,8 +449,7 @@ details[open] summary::after {
 details p {
   padding: 0 20px 15px 20px;
   margin: 0;
-  color: #555;
-  line-height: 1.5;
+  color: var(--clr-darkslateblue);
 }
 .image-wrap {
   margin: 10px;
