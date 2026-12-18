@@ -653,3 +653,7 @@ details p {
   display: block;
   cursor: pointer;
 }
+
+.link {
+  text-align: center;
+}
