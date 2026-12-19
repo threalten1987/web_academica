@@ -364,6 +364,7 @@ p.teaching-paragraph {
     box-shadow 0.3s ease;
   flex: 1 1 220px;
   max-width: 500px;
+  border: 2px solid var(--clr-black);
 }
 
 .teaching-card-image {
@@ -377,6 +378,14 @@ p.teaching-paragraph {
   margin: 10px;
   font-size: 16px;
   text-align: center;
+}
+
+.teaching-card-text a {
+  color: inherit;
+}
+
+.teaching-card-text a:visited{
+  color: inherit;
 }
 
 .teaching-card:hover {
@@ -653,3 +662,4 @@ details p {
   display: block;
   cursor: pointer;
 }
+
