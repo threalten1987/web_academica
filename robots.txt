@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+Disallow: /.agent/
+Disallow: /.opencode/
+Disallow: /.vscode/
+Disallow: /openspec/
+Disallow: /AGENTS.md
+
+Sitemap: https://javieraarayamoreno.com/sitemap.xml
